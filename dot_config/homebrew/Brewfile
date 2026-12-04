@@ -73,8 +73,6 @@ brew "wget"
 brew "zoxide"
 # Privacy-focused app for managing your finances
 cask "actual"
-# View, print, and comment on PDF documents
-cask "adobe-acrobat-reader", greedy: true
 # Image editing and design software
 cask "affinity"
 # Multi-track audio editor and recorder
@@ -110,8 +108,6 @@ cask "openlogi"
 # Calculate the overall performance of an investment portfolio
 cask "portfolioperformance"
 # Scientific and technical publishing system built on Pandoc
-cask "quarto"
-# Imaging utility to install operating systems to a microSD card
 cask "raspberry-pi-imager"
 # Instant messaging application focusing on security
 cask "signal"
